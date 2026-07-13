@@ -12,6 +12,7 @@ Official website for Surabhi Science Academy & Computers, an MKCL Authorised Lea
 * **Google Rating:** ⭐ 4.8
 * **Students Trained:** 10,000+
 * **Courses Offered:** 265+
+* Newly added
 
 
 🚀 Features
