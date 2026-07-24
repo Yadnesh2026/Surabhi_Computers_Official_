@@ -14,10 +14,7 @@ Official website for Surabhi Science Academy & Computers, an MKCL Authorised Lea
 * **Courses Offered:** 265+
 * Newly added
 
-
-
-
-
+  
 🚀 Features
 
 1. Smooth GSAP scroll animations
